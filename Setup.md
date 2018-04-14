@@ -1,8 +1,20 @@
 # Intro
 
-I wanted to list all of the steps required to configure the development environment required for this course.  At this moment (through Section 2) I found these resources are needed
+I wanted to list all of the steps required to configure the development environment required for this course.  At this moment (through Section 2) I found these resources are needed:
 
+# Have to install
 * Metamask browser plugin
 * node.js
-* * web3
-* *
+  * web3
+  * mocha
+  * ganache-cli
+  * truffle
+* Code editor, like Atom, or VS Code
+
+# Have to create accounts
+* Infura.io
+
+# Other websites need to use
+* https://rinkeby.etherscan.io/
+* http://www.rinkeby-faucet.com/
+* http://remix.ethereum.org/
