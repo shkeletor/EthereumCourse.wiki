@@ -18,3 +18,7 @@ I wanted to list all of the steps required to configure the development environm
 * https://rinkeby.etherscan.io/
 * http://www.rinkeby-faucet.com/
 * http://remix.ethereum.org/
+
+# Problems encountered
+* If have python3, but not python2, web3 will fail to install, with error message about python version.  Solution, install python2 from anaconda on top of python3.
+* npm sometimes fails to install, with error message mentioning priviledge level.  Solution: use "sudo npm install ..." to run as root.
