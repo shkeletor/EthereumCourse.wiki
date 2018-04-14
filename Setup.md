@@ -5,7 +5,7 @@ I wanted to list all of the steps required to configure the development environm
 # Have to install
 * Metamask browser plugin
 * node.js
-  * web3
+  * web3 (need to install python v2 beforehand)
   * mocha
   * ganache-cli
   * truffle
