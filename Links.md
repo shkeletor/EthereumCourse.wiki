@@ -4,6 +4,7 @@
 
 # Other useful links
 * [A gentle introduction](https://blog.zeppelin.solutions/a-gentle-introduction-to-ethereum-programming-part-1-783cc7796094)
+* [Awesome learning list](https://github.com/sindresorhus/awesome#learn)
 
 # Other things to learn
 * Grav
