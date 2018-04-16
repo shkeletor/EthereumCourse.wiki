@@ -11,3 +11,4 @@
 * Grav
 * Javascript / Node
 * Agile process
+* [Entrepreneurial course](https://www.coursera.org/learn/entrepreneurship-strategy/lecture/5uYQ8/identifying-the-intimate-pillars-of-your-entrepreneurial-journey-your-personal)
